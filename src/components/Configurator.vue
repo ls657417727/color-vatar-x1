@@ -246,13 +246,19 @@ function switchBgColor(bgColor: string) {
 
 function switchWidget(widgetType: WidgetType, widgetShape: WidgetShape) {
   if (widgetShape && avatarOption.value.widgets?.[widgetType]) {
+    const currentWidget = avatarOption.value.widgets[widgetType]
+    const needsDefaultColor =
+      (widgetType === WidgetType.Eyebrows || widgetType === WidgetType.Eyes) &&
+      !currentWidget?.fillColor
+
     setAvatarOption({
       ...avatarOption.value,
       widgets: {
         ...avatarOption.value.widgets,
         [widgetType]: {
-          ...avatarOption.value.widgets?.[widgetType],
+          ...currentWidget,
           shape: widgetShape,
+          ...(needsDefaultColor ? { fillColor: '#000000' } : undefined),
           ...(widgetShape === BeardShape.Scruff
             ? { zIndex: AVATAR_LAYER['mouth'].zIndex - 1 }
             : undefined),

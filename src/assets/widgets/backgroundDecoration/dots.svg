@@ -1,12 +1,12 @@
 <svg
-  width="400"
-  height="400"
-  viewBox="0 0 400 400"
+  width="600"
+  height="600"
+  viewBox="0 0 600 600"
   fill="none"
   xmlns="http://www.w3.org/2000/svg"
 >
   <title>backgroundDecoration - dots</title>
-  <g>
+  <g transform="translate(-100, -65)">
     <circle cx="30" cy="30" r="8" fill="$fillColor" />
     <circle cx="90" cy="30" r="8" fill="$fillColor" />
     <circle cx="150" cy="30" r="8" fill="$fillColor" />
@@ -14,6 +14,7 @@
     <circle cx="270" cy="30" r="8" fill="$fillColor" />
     <circle cx="330" cy="30" r="8" fill="$fillColor" />
     <circle cx="390" cy="30" r="8" fill="$fillColor" />
+    <circle cx="450" cy="30" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="90" r="8" fill="$fillColor" />
     <circle cx="90" cy="90" r="8" fill="$fillColor" />
@@ -22,6 +23,7 @@
     <circle cx="270" cy="90" r="8" fill="$fillColor" />
     <circle cx="330" cy="90" r="8" fill="$fillColor" />
     <circle cx="390" cy="90" r="8" fill="$fillColor" />
+    <circle cx="450" cy="90" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="150" r="8" fill="$fillColor" />
     <circle cx="90" cy="150" r="8" fill="$fillColor" />
@@ -30,6 +32,7 @@
     <circle cx="270" cy="150" r="8" fill="$fillColor" />
     <circle cx="330" cy="150" r="8" fill="$fillColor" />
     <circle cx="390" cy="150" r="8" fill="$fillColor" />
+    <circle cx="450" cy="150" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="210" r="8" fill="$fillColor" />
     <circle cx="90" cy="210" r="8" fill="$fillColor" />
@@ -38,6 +41,7 @@
     <circle cx="270" cy="210" r="8" fill="$fillColor" />
     <circle cx="330" cy="210" r="8" fill="$fillColor" />
     <circle cx="390" cy="210" r="8" fill="$fillColor" />
+    <circle cx="450" cy="210" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="270" r="8" fill="$fillColor" />
     <circle cx="90" cy="270" r="8" fill="$fillColor" />
@@ -46,6 +50,7 @@
     <circle cx="270" cy="270" r="8" fill="$fillColor" />
     <circle cx="330" cy="270" r="8" fill="$fillColor" />
     <circle cx="390" cy="270" r="8" fill="$fillColor" />
+    <circle cx="450" cy="270" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="330" r="8" fill="$fillColor" />
     <circle cx="90" cy="330" r="8" fill="$fillColor" />
@@ -54,6 +59,7 @@
     <circle cx="270" cy="330" r="8" fill="$fillColor" />
     <circle cx="330" cy="330" r="8" fill="$fillColor" />
     <circle cx="390" cy="330" r="8" fill="$fillColor" />
+    <circle cx="450" cy="330" r="8" fill="$fillColor" />
 
     <circle cx="30" cy="390" r="8" fill="$fillColor" />
     <circle cx="90" cy="390" r="8" fill="$fillColor" />
@@ -62,5 +68,24 @@
     <circle cx="270" cy="390" r="8" fill="$fillColor" />
     <circle cx="330" cy="390" r="8" fill="$fillColor" />
     <circle cx="390" cy="390" r="8" fill="$fillColor" />
+    <circle cx="450" cy="390" r="8" fill="$fillColor" />
+
+    <circle cx="30" cy="450" r="8" fill="$fillColor" />
+    <circle cx="90" cy="450" r="8" fill="$fillColor" />
+    <circle cx="150" cy="450" r="8" fill="$fillColor" />
+    <circle cx="210" cy="450" r="8" fill="$fillColor" />
+    <circle cx="270" cy="450" r="8" fill="$fillColor" />
+    <circle cx="330" cy="450" r="8" fill="$fillColor" />
+    <circle cx="390" cy="450" r="8" fill="$fillColor" />
+    <circle cx="450" cy="450" r="8" fill="$fillColor" />
+
+    <circle cx="30" cy="510" r="8" fill="$fillColor" />
+    <circle cx="90" cy="510" r="8" fill="$fillColor" />
+    <circle cx="150" cy="510" r="8" fill="$fillColor" />
+    <circle cx="210" cy="510" r="8" fill="$fillColor" />
+    <circle cx="270" cy="510" r="8" fill="$fillColor" />
+    <circle cx="330" cy="510" r="8" fill="$fillColor" />
+    <circle cx="390" cy="510" r="8" fill="$fillColor" />
+    <circle cx="450" cy="510" r="8" fill="$fillColor" />
   </g>
 </svg>

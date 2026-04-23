@@ -72,10 +72,10 @@ function getWrapperShapeStyle() {
 const faceDecorationPositionTransform: Readonly<{
   [key in `${FaceDecorationPosition}`]: { x: number; y: number }
 }> = {
-  [FaceDecorationPosition.NoseBridge]: { x: 0, y: 0 },
-  [FaceDecorationPosition.RightCheek]: { x: 40, y: 30 },
-  [FaceDecorationPosition.LeftCheek]: { x: -50, y: 30 },
-  [FaceDecorationPosition.Forehead]: { x: -5, y: -40 },
+  [FaceDecorationPosition.NoseBridge]: { x: 60, y: 95 },
+  [FaceDecorationPosition.RightCheek]: { x: 110, y: 115 },
+  [FaceDecorationPosition.LeftCheek]: { x: 10, y: 115 },
+  [FaceDecorationPosition.Forehead]: { x: 60, y: 45 },
 }
 
 const svgContent = ref('')
@@ -116,6 +116,13 @@ watchEffect(async () => {
       }
       if (skinColor && widgetType === WidgetType.Ear) {
         widgetFillColor = skinColor
+      }
+
+      if (
+        (widgetType === WidgetType.Eyebrows || widgetType === WidgetType.Eyes) &&
+        !widgetFillColor
+      ) {
+        widgetFillColor = '#000000'
       }
 
       let content = svgRaw
