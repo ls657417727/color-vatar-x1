@@ -36,12 +36,14 @@ export enum BackgroundDecorationShape {
   Dots = 'dots',
   Stripes = 'stripes',
   Grid = 'grid',
+  None = 'none',
 }
 
 export enum FaceDecorationShape {
   Scar = 'scar',
   Heart = 'heart',
   Bandage = 'bandage',
+  None = 'none',
 }
 
 export enum FaceDecorationPosition {

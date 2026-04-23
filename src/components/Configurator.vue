@@ -193,13 +193,18 @@ onMounted(() => {
 
 async function getWidgets(widgetType: WidgetType) {
   const list = SETTINGS[`${widgetType}Shape`]
+  const defaultColor = widgetType === WidgetType.Eyebrows || widgetType === WidgetType.Eyes 
+    ? '#000000' 
+    : SETTINGS.commonColors[0]
   // const promises: Promise<string>[] = list.map(async (widget: string) => {
   //   return (await import(`../assets/preview/${widgetType}/${widget}.svg?raw`))
   //     .default
   // })
   const promises: Promise<string>[] = list.map(async (widget: string) => {
     if (widget !== 'none' && previewData?.[widgetType]?.[widget]) {
-      return (await previewData[widgetType][widget]()).default
+      let svgRaw = (await previewData[widgetType][widget]()).default
+      svgRaw = svgRaw.replaceAll('$fillColor', defaultColor)
+      return svgRaw
     }
     return 'X'
   })

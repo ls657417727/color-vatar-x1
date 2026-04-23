@@ -105,11 +105,13 @@ export function getRandomAvatarOption(
         shape: getRandomValue(SETTINGS.eyebrowsShape, {
           avoid: [useOption.widgets?.eyebrows?.shape],
         }),
+        fillColor: '#000000',
       },
       eyes: {
         shape: getRandomValue(SETTINGS.eyesShape, {
           avoid: [useOption.widgets?.eyes?.shape],
         }),
+        fillColor: '#000000',
       },
       nose: {
         shape: getRandomValue(SETTINGS.noseShape, {
