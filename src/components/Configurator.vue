@@ -72,7 +72,10 @@
           v-if="
             s.widgetType === WidgetType.Tops ||
             s.widgetType === WidgetType.Face ||
-            s.widgetType === WidgetType.Clothes
+            s.widgetType === WidgetType.Clothes ||
+            s.widgetType === WidgetType.Eyebrows ||
+            s.widgetType === WidgetType.Eyes ||
+            s.widgetType === WidgetType.BackgroundDecoration
           "
           class="color-picker"
           :open="s.widgetType === WidgetType.Face"
@@ -94,6 +97,28 @@
                   active: fillColor === getWidgetColor(s.widgetType),
                 }"
               />
+            </li>
+          </ul>
+        </details>
+
+        <details
+          v-if="s.widgetType === WidgetType.FaceDecoration"
+          class="color-picker"
+        >
+          <summary class="color">{{ t('label.position') }}</summary>
+          <ul class="position-list">
+            <li
+              v-for="position in SETTINGS.faceDecorationPosition"
+              :key="position"
+              class="position-list__item"
+              @click="setFaceDecorationPosition(position)"
+            >
+              <span
+                :class="{
+                  active: position === getFaceDecorationPosition(),
+                }"
+                >{{ t(`faceDecorationPosition.${position}`) }}</span
+              >
             </li>
           </ul>
         </details>
@@ -126,6 +151,7 @@ import {
   type WidgetShape,
   type WrapperShape,
   BeardShape,
+  FaceDecorationPosition,
   WidgetType,
 } from '@/enums'
 import { useAvatarOption } from '@/hooks'
@@ -250,10 +276,35 @@ function getWidgetColor(type: string) {
   if (
     type === WidgetType.Face ||
     type === WidgetType.Tops ||
-    type === WidgetType.Clothes
+    type === WidgetType.Clothes ||
+    type === WidgetType.Eyebrows ||
+    type === WidgetType.Eyes ||
+    type === WidgetType.BackgroundDecoration
   ) {
     return avatarOption.value.widgets[type]?.fillColor
   } else return ''
+}
+
+function setFaceDecorationPosition(position: FaceDecorationPosition) {
+  if (avatarOption.value.widgets?.[WidgetType.FaceDecoration]) {
+    setAvatarOption({
+      ...avatarOption.value,
+      widgets: {
+        ...avatarOption.value.widgets,
+        [WidgetType.FaceDecoration]: {
+          ...avatarOption.value.widgets?.[WidgetType.FaceDecoration],
+          position,
+        },
+      },
+    })
+  }
+}
+
+function getFaceDecorationPosition() {
+  return (
+    avatarOption.value.widgets?.[WidgetType.FaceDecoration]?.position ||
+    FaceDecorationPosition.NoseBridge
+  )
 }
 </script>
 
@@ -389,6 +440,37 @@ function getWidgetColor(type: string) {
 
         &.active::after {
           opacity: 1;
+        }
+      }
+    }
+  }
+
+  .position-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    .position-list__item {
+      position: relative;
+      z-index: 1;
+      width: calc(100% / 4);
+      padding: 0.6rem 0;
+      cursor: pointer;
+      transition: transform 0.2s;
+      text-align: center;
+
+      span {
+        display: inline-block;
+        padding: 0.3rem 0.6rem;
+        border-radius: 0.5rem;
+        background-color: lighten(var.$color-configurator, 6);
+        color: var.$color-text;
+        font-size: small;
+        transition: background-color 0.2s;
+
+        &.active {
+          background-color: var.$color-accent;
+          color: white;
         }
       }
     }

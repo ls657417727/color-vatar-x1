@@ -1,0 +1,17 @@
+<svg
+  width="400"
+  height="400"
+  viewBox="0 0 400 400"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g transform="translate(-100, -65)">
+    <title>backgroundDecoration - stripes</title>
+    <defs>
+      <pattern id="stripesPattern" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect x="0" y="0" width="10" height="20" fill="$fillColor" />
+      </pattern>
+    </defs>
+    <rect x="-100" y="-65" width="600" height="600" fill="url(#stripesPattern)" />
+  </g>
+</svg>

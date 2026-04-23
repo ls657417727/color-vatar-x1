@@ -1,4 +1,4 @@
-import { WidgetType } from '@/enums'
+import { FaceDecorationPosition, WidgetType } from '@/enums'
 
 export const zh = {
   action: {
@@ -19,6 +19,7 @@ export const zh = {
     borderColor: '边框颜色',
     backgroundColor: '背景颜色',
     colors: '颜色',
+    position: '位置',
   },
   widgetType: {
     [WidgetType.Face]: '脸蛋',
@@ -32,6 +33,14 @@ export const zh = {
     [WidgetType.Mouth]: '嘴巴',
     [WidgetType.Beard]: '胡子',
     [WidgetType.Clothes]: '衣着',
+    [WidgetType.BackgroundDecoration]: '背景装饰',
+    [WidgetType.FaceDecoration]: '脸部装饰',
+  },
+  faceDecorationPosition: {
+    [FaceDecorationPosition.NoseBridge]: '鼻梁',
+    [FaceDecorationPosition.RightCheek]: '右脸',
+    [FaceDecorationPosition.LeftCheek]: '左脸',
+    [FaceDecorationPosition.Forehead]: '额头',
   },
   wrapperShape: {
     circle: '圆形',

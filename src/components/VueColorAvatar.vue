@@ -29,7 +29,7 @@ export interface VueColorAvatarRef {
 <script lang="ts" setup>
 import { ref, toRefs, watchEffect } from 'vue'
 
-import { WidgetType, WrapperShape } from '@/enums'
+import { FaceDecorationPosition, WidgetType, WrapperShape } from '@/enums'
 import type { AvatarOption } from '@/types'
 import { getRandomAvatarOption } from '@/utils'
 import { AVATAR_LAYER, NONE, SHAPE_STYLE_SET } from '@/utils/constant'
@@ -67,6 +67,15 @@ function getWrapperShapeClassName() {
 
 function getWrapperShapeStyle() {
   return SHAPE_STYLE_SET[avatarOption.value.wrapperShape ?? WrapperShape.Circle]
+}
+
+const faceDecorationPositionTransform: Readonly<{
+  [key in `${FaceDecorationPosition}`]: { x: number; y: number }
+}> = {
+  [FaceDecorationPosition.NoseBridge]: { x: 0, y: 0 },
+  [FaceDecorationPosition.RightCheek]: { x: 40, y: 30 },
+  [FaceDecorationPosition.LeftCheek]: { x: -50, y: 30 },
+  [FaceDecorationPosition.Forehead]: { x: -5, y: -40 },
 }
 
 const svgContent = ref('')
@@ -109,10 +118,21 @@ watchEffect(async () => {
         widgetFillColor = skinColor
       }
 
-      const content = svgRaw
+      let content = svgRaw
         .slice(svgRaw.indexOf('>', svgRaw.indexOf('<svg')) + 1)
         .replace('</svg>', '')
         .replaceAll('$fillColor', widgetFillColor || 'transparent')
+
+      if (
+        widgetType === WidgetType.FaceDecoration &&
+        'position' in widget &&
+        widget.position
+      ) {
+        const transform = faceDecorationPositionTransform[widget.position]
+        if (transform) {
+          content = `<g transform="translate(${transform.x}, ${transform.y})">${content}</g>`
+        }
+      }
 
       return `
         <g id="vue-color-avatar-${sortedList[i][0]}">
