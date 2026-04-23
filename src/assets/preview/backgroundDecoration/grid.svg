@@ -1,0 +1,17 @@
+<svg
+  width="400"
+  height="400"
+  viewBox="0 0 400 400"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g transform="translate(-100, -65)">
+    <title>backgroundDecoration - grid</title>
+    <defs>
+      <pattern id="gridPatternPreview" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="$fillColor" stroke-width="1" />
+      </pattern>
+    </defs>
+    <rect x="-100" y="-65" width="600" height="600" fill="url(#gridPatternPreview)" />
+  </g>
+</svg>

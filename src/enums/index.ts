@@ -28,6 +28,27 @@ export enum WidgetType {
   Mouth = 'mouth',
   Beard = 'beard',
   Clothes = 'clothes',
+  BackgroundDecoration = 'backgroundDecoration',
+  FaceDecoration = 'faceDecoration',
+}
+
+export enum BackgroundDecorationShape {
+  Dots = 'dots',
+  Stripes = 'stripes',
+  Grid = 'grid',
+}
+
+export enum FaceDecorationShape {
+  Scar = 'scar',
+  Heart = 'heart',
+  Bandage = 'bandage',
+}
+
+export enum FaceDecorationPosition {
+  NoseBridge = 'noseBridge',
+  RightCheek = 'rightCheek',
+  LeftCheek = 'leftCheek',
+  Forehead = 'forehead',
 }
 
 export enum WrapperShape {
@@ -129,3 +150,5 @@ export type WidgetShape =
   | BeardShape
   | GlassesShape
   | ClothesShape
+  | BackgroundDecorationShape
+  | FaceDecorationShape

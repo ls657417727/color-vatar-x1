@@ -2,6 +2,7 @@ import {
   type EarringsShape,
   type GlassesShape,
   BeardShape,
+  FaceDecorationPosition,
   Gender,
   TopsShape,
 } from '@/enums'
@@ -138,6 +139,18 @@ export function getRandomAvatarOption(
           avoid: [useOption.widgets?.clothes?.shape],
         }),
         fillColor: getRandomFillColor(),
+      },
+      backgroundDecoration: {
+        shape: getRandomValue(SETTINGS.backgroundDecorationShape, {
+          usually: [NONE],
+        }),
+        fillColor: getRandomFillColor(),
+      },
+      faceDecoration: {
+        shape: getRandomValue(SETTINGS.faceDecorationShape, {
+          usually: [NONE],
+        }),
+        position: FaceDecorationPosition.NoseBridge,
       },
     },
   }
