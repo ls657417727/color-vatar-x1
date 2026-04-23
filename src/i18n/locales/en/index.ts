@@ -1,4 +1,4 @@
-import { WidgetType } from '@/enums'
+import { FaceDecorationPosition, WidgetType } from '@/enums'
 
 export const en = {
   action: {
@@ -19,6 +19,7 @@ export const en = {
     borderColor: 'Border Color',
     backgroundColor: 'Background Color',
     colors: 'colors',
+    position: 'position',
   },
   widgetType: {
     [WidgetType.Face]: 'Face',
@@ -32,6 +33,14 @@ export const en = {
     [WidgetType.Mouth]: 'Mouth',
     [WidgetType.Beard]: 'Beard',
     [WidgetType.Clothes]: 'Clothes',
+    [WidgetType.BackgroundDecoration]: 'Background Decoration',
+    [WidgetType.FaceDecoration]: 'Face Decoration',
+  },
+  faceDecorationPosition: {
+    [FaceDecorationPosition.NoseBridge]: 'Nose Bridge',
+    [FaceDecorationPosition.RightCheek]: 'Right Cheek',
+    [FaceDecorationPosition.LeftCheek]: 'Left Cheek',
+    [FaceDecorationPosition.Forehead]: 'Forehead',
   },
   wrapperShape: {
     circle: 'Circle',

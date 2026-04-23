@@ -1,12 +1,15 @@
 import type { AvatarOption, AvatarSettings } from '@/types'
 
 import {
+  BackgroundDecorationShape,
   BeardShape,
   ClothesShape,
   EarringsShape,
   EarShape,
   EyebrowsShape,
   EyesShape,
+  FaceDecorationPosition,
+  FaceDecorationShape,
   FaceShape,
   Gender,
   GlassesShape,
@@ -53,6 +56,12 @@ export const AVATAR_LAYER: Readonly<{
   [WidgetType.Clothes]: {
     zIndex: 110,
   },
+  [WidgetType.BackgroundDecoration]: {
+    zIndex: 5,
+  },
+  [WidgetType.FaceDecoration]: {
+    zIndex: 95,
+  },
 }
 
 export const SETTINGS: Readonly<AvatarSettings> = {
@@ -70,6 +79,9 @@ export const SETTINGS: Readonly<AvatarSettings> = {
   mouthShape: Object.values(MouthShape),
   beardShape: Object.values(BeardShape),
   clothesShape: Object.values(ClothesShape),
+  backgroundDecorationShape: Object.values(BackgroundDecorationShape),
+  faceDecorationShape: Object.values(FaceDecorationShape),
+  faceDecorationPosition: Object.values(FaceDecorationPosition),
 
   commonColors: [
     '#6BD9E9',

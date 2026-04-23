@@ -1,10 +1,12 @@
 import {
+  BackgroundDecorationShape,
   BeardShape,
   ClothesShape,
   EarringsShape,
   EarShape,
   EyebrowsShape,
   EyesShape,
+  FaceDecorationShape,
   FaceShape,
   GlassesShape,
   MouthShape,
@@ -105,6 +107,24 @@ const widgetData: Data = {
     [TopsShape.Turban]: () => import(`../assets/widgets/tops/turban.svg?raw`),
     [TopsShape.Wave]: () => import(`../assets/widgets/tops/wave.svg?raw`),
   },
+
+  [WidgetType.BackgroundDecoration]: {
+    [BackgroundDecorationShape.Dots]: () =>
+      import(`../assets/widgets/backgroundDecoration/dots.svg?raw`),
+    [BackgroundDecorationShape.Stripes]: () =>
+      import(`../assets/widgets/backgroundDecoration/stripes.svg?raw`),
+    [BackgroundDecorationShape.Grid]: () =>
+      import(`../assets/widgets/backgroundDecoration/grid.svg?raw`),
+  },
+
+  [WidgetType.FaceDecoration]: {
+    [FaceDecorationShape.Scar]: () =>
+      import(`../assets/widgets/faceDecoration/scar.svg?raw`),
+    [FaceDecorationShape.Heart]: () =>
+      import(`../assets/widgets/faceDecoration/heart.svg?raw`),
+    [FaceDecorationShape.Bandage]: () =>
+      import(`../assets/widgets/faceDecoration/bandage.svg?raw`),
+  },
 }
 
 const previewData: Data = {
@@ -190,6 +210,24 @@ const previewData: Data = {
     [TopsShape.Punk]: () => import(`../assets/preview/tops/punk.svg?raw`),
     [TopsShape.Turban]: () => import(`../assets/preview/tops/turban.svg?raw`),
     [TopsShape.Wave]: () => import(`../assets/preview/tops/wave.svg?raw`),
+  },
+
+  [WidgetType.BackgroundDecoration]: {
+    [BackgroundDecorationShape.Dots]: () =>
+      import(`../assets/preview/backgroundDecoration/dots.svg?raw`),
+    [BackgroundDecorationShape.Stripes]: () =>
+      import(`../assets/preview/backgroundDecoration/stripes.svg?raw`),
+    [BackgroundDecorationShape.Grid]: () =>
+      import(`../assets/preview/backgroundDecoration/grid.svg?raw`),
+  },
+
+  [WidgetType.FaceDecoration]: {
+    [FaceDecorationShape.Scar]: () =>
+      import(`../assets/preview/faceDecoration/scar.svg?raw`),
+    [FaceDecorationShape.Heart]: () =>
+      import(`../assets/preview/faceDecoration/heart.svg?raw`),
+    [FaceDecorationShape.Bandage]: () =>
+      import(`../assets/preview/faceDecoration/bandage.svg?raw`),
   },
 }
 

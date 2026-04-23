@@ -3,12 +3,15 @@ import { type NONE } from '@/utils/constant'
 export type None = typeof NONE
 
 import {
+  type BackgroundDecorationShape,
   type BeardShape,
   type ClothesShape,
   type EarringsShape,
   type EarShape,
   type EyebrowsShape,
   type EyesShape,
+  type FaceDecorationPosition,
+  type FaceDecorationShape,
   type FaceShape,
   type Gender,
   type GlassesShape,
@@ -25,6 +28,10 @@ interface Widget<Shape> {
   strokeColor?: string
 }
 
+interface FaceDecorationWidget extends Widget<FaceDecorationShape> {
+  position?: FaceDecorationPosition
+}
+
 type AvatarWidgets = {
   face: Widget<FaceShape>
   tops: Widget<TopsShape>
@@ -37,6 +44,8 @@ type AvatarWidgets = {
   mouth: Widget<MouthShape>
   beard: Widget<BeardShape>
   clothes: Widget<ClothesShape>
+  backgroundDecoration: Widget<BackgroundDecorationShape>
+  faceDecoration: FaceDecorationWidget
 }
 
 export interface AvatarOption {
@@ -67,6 +76,9 @@ export interface AvatarSettings {
   beardShape: BeardShape[]
   glassesShape: GlassesShape[]
   clothesShape: ClothesShape[]
+  backgroundDecorationShape: BackgroundDecorationShape[]
+  faceDecorationShape: FaceDecorationShape[]
+  faceDecorationPosition: FaceDecorationPosition[]
 
   commonColors: string[]
   skinColors: string[]
